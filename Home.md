@@ -1,0 +1,1 @@
+Here I will make basic annotations on how the Discord bot can be managed.
